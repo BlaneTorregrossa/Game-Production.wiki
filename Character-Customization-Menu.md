@@ -5,4 +5,5 @@ The objective of the character customization menu is to have the user(s) to sele
 * Arm
 * Legs
 * Head
+* 
 Each time a new part is selected, the previous part that occupied it's position is replaced and then each part selected for the character is brought back into the scene in a given order.
