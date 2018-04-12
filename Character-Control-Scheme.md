@@ -9,7 +9,7 @@ Control Scheme for Xbox One controller
 Current Control Scheme for Testing on Keyboard.
 * WASD Keys: Movement
 * Arrow Keys: Aim/Look in direction
-* Alt: Attack with right arm weapon
-* Ctrl: Attack with left arm weapon
+* E: Attack with right arm weapon
+* Q: Attack with left arm weapon
 * Shift: Head Ability
 * Space: Dash
